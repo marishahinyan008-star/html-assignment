@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mari Shahinyan - Personal Webpage</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-content">
+            <img src="portrait.jpg" alt="Portrait of Mari Shahinyan" class="portrait">
+            <div class="header-text">
+                <h1 class="name-title">Mari Shahinyan</h1>
+                <p class="tagline">Business Analytics Student · Pre-Law · CSUN</p>
+                <p class="tagline">English · Armenian · Russian</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="about">
+            <h2>About Me</h2>
+            <p>
+                I am a Business Analytics student at California State University, Northridge (CSUN),
+                on a pre-law track. I enjoy combining data, business, and law to understand how
+                organizations make decisions and how those decisions affect people in real life.
+                Outside of school and work, I like writing, dancing, and working on creative projects.
+            </p>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+            <ul class="timeline">
+                <li>
+                    <strong>California State University, Northridge (CSUN)</strong><br>
+                    B.S. in Business Analytics, Pre-Law<br>
+                    <span class="meta">Expected Graduation: Spring 2026</span>
+                </li>
+                <li>
+                    <strong>Burbank High School</strong><br>
+                    High School Diploma<br>
+                    <span class="meta">Graduated: 2022</span>
+                </li>
+            </ul>
+        </section>
+
+        <section id="experience">
+            <h2>Work Experience</h2>
+
+            <article class="job">
+                <h3>Student Licensing Assistant</h3>
+                <p class="job-meta">California State University, Northridge · Licensing Department</p>
+                <ul>
+                    <li>Support licensing operations and coordinate with campus partners.</li>
+                    <li>Work with documents, data, and communication related to campus branding and usage.</li>
+                </ul>
+            </article>
+
+            <article class="job">
+                <h3>Legal Assistant</h3>
+                <p class="job-meta">Various Law Firms</p>
+                <ul>
+                    <li>Drafted letters and basic legal documents under supervision.</li>
+                    <li>Communicated with clients, scheduled meetings, and managed case files.</li>
+                    <li>Handled administrative and computer-based tasks to support attorneys.</li>
+                </ul>
+            </article>
+
+            <article class="job">
+                <h3>Intern · Treasurer's Office</h3>
+                <p class="job-meta">City of Glendale</p>
+                <ul>
+                    <li>Assisted with office tasks in a municipal finance environment.</li>
+                    <li>Learned how local government manages funds and public services.</li>
+                </ul>
+            </article>
+        </section>
+
+        <section id="interests">
+            <h2>Career Interests</h2>
+            <p>
+                My long-term goal is to attend law school and work in a field where business, data, and law intersect.
+                I am especially interested in:
+            </p>
+            <ul>
+                <li>Business and data analytics for decision-making.</li>
+                <li>Corporate and business law.</li>
+                <li>Using data to improve fairness and transparency in organizations.</li>
+                <li>Creative projects like writing and digital content that connect with people.</li>
+            </ul>
+        </section>
+
+        <section id="courses">
+            <h2>Courses This Semester</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Course Name</th>
+                        <th>Section #</th>
+                        <th>No. of Credits</th>
+                        <th>Days of Class Meeting</th>
+                        <th>Notes</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>IS 312</td>
+                        <td>01</td>
+                        <td>3</td>
+                        <td>Monday &amp; Wednesday</td>
+                        <td>In-person</td>
+                    </tr>
+                    <tr>
+                        <td>BANA 310</td>
+                        <td>01</td>
+                        <td>3</td>
+                        <td>Tuesday &amp; Thursday</td>
+                        <td>In-person</td>
+                    </tr>
+                    <tr>
+                        <td>BANA 410</td>
+                        <td>01</td>
+                        <td>3</td>
+                        <td>Thursday</td>
+                        <td>In-person</td>
+                    </tr>
+                    <tr>
+                        <td>MKT 356</td>
+                        <td>01</td>
+                        <td>3</td>
+                        <td>Thursday</td>
+                        <td>In-person</td>
+                    </tr>
+                    <tr>
+                        <td>SOM 306</td>
+                        <td>01</td>
+                        <td>3</td>
+                        <td>Online</td>
+                        <td>Online course</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; <span id="year"></span> Mari Shahinyan</p>
+        </div>
+        <script>
+            document.getElementById("year").textContent = new Date().getFullYear();
+        </script>
+    </footer>
+</body>
+</html>
+
